@@ -41,6 +41,11 @@ const { currentPath } = Astro.props;
   #sidebar.open {
     left: 0;
   }
+  @media (width < 992px) and (scripting: enabled) {
+    #sidebar:not(.open) {
+      visibility: hidden;
+    }
+  }
   @media (min-width: 992px) {
     #sidebar {
       left: 0;
